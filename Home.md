@@ -1,4 +1,4 @@
-[TOC]
+[[__TOC__]]
 
 #SQL Tips and Tricks
 There are tips and tricks I forget as a into and out of multiple languages (powershell, SQL, KQL, API, YAML)
